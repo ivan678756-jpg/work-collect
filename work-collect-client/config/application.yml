@@ -1,0 +1,12 @@
+api_id: 33533494
+api_hash: c8db6b4f074a8a116d2fbe76bdabf943
+
+file_path: ../download
+collect_server_url: http://127.0.0.1:8021
+
+spring:
+  data:
+    redis:
+      host: 34.96.184.146
+      port: 8002
+      password: D86E6uVtZS00e

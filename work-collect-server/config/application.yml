@@ -1,0 +1,25 @@
+server.port: 8021
+
+spring:
+  application:
+    name: work-collect
+  datasource:
+    username: findwork
+    password: DEnvQt1oqS2kO1
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://34.96.184.146:8001/findwork?characterEncoding=UTF-8&useUnicode=true&useSSL=false&tinyInt1isBit=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai
+    druid:
+      initial-size: 5
+      min-idle: 5
+      maxActive: 20
+      maxWait: 60000
+      validationQuery: SELECT 1 FROM DUAL
+      filters: wall,slf4j
+  data:
+    redis:
+      host: 34.96.184.146
+      port: 8002
+      password: D86E6uVtZS00e
+
+
+admin.security: QehRtlv2UgUAqI
